@@ -10,4 +10,7 @@ Password: &lt;ldap password&gt;
 Users suffix: ou=Uers
 Group suffix: ou=Groups
 Enable PAM: Yes</code></pre>
+Extra options:
+nss_map_objectclass posixGroup groupOfNames
+nss_map_attribute uniqueMember member
 <p id="bkmrk-you-should-be-able-t">You should be able to see User and Group populate from LDAP</p>

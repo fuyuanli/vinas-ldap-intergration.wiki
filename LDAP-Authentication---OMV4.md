@@ -9,8 +9,8 @@ Root Bind DN: cn=admin,dc=example,dc=com
 Password: &lt;ldap password&gt;
 Users suffix: ou=Uers
 Group suffix: ou=Groups
-Enable PAM: Yes</code></pre>
+Enable PAM: Yes
 Extra options:
 nss_map_objectclass posixGroup groupOfNames
-nss_map_attribute uniqueMember member
+nss_map_attribute uniqueMember member</code></pre>
 <p id="bkmrk-you-should-be-able-t">You should be able to see User and Group populate from LDAP</p>
